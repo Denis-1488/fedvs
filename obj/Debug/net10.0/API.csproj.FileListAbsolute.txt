@@ -1,0 +1,14 @@
+D:\API\bin\Debug\net10.0\API.exe
+D:\API\bin\Debug\net10.0\API.deps.json
+D:\API\bin\Debug\net10.0\API.runtimeconfig.json
+D:\API\bin\Debug\net10.0\API.dll
+D:\API\bin\Debug\net10.0\API.pdb
+D:\API\obj\Debug\net10.0\API.GeneratedMSBuildEditorConfig.editorconfig
+D:\API\obj\Debug\net10.0\API.AssemblyInfoInputs.cache
+D:\API\obj\Debug\net10.0\API.AssemblyInfo.cs
+D:\API\obj\Debug\net10.0\API.csproj.CoreCompileInputs.cache
+D:\API\obj\Debug\net10.0\API.dll
+D:\API\obj\Debug\net10.0\refint\API.dll
+D:\API\obj\Debug\net10.0\API.pdb
+D:\API\obj\Debug\net10.0\API.genruntimeconfig.cache
+D:\API\obj\Debug\net10.0\ref\API.dll
